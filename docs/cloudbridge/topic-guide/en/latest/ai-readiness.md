@@ -8,7 +8,7 @@ Use task-based instructions, prerequisites, commands, response examples, and tro
 
 ## LLM training and evaluation pipelines
 
-Maintain stable definitions, consisent product names, clear source ownership, and version labels. Review licensing and data-governance requirements before any training use. Publishing a website does **not** mean its content is automatically suitable or authorized for training.
+Maintain stable definitions, consistent product names, clear source ownership, and version labels. Review licensing and data-governance requirements before any training use. Publishing a website does **not** mean its content is automatically suitable or authorized for training.
 
 ## Retrieval agents
 
